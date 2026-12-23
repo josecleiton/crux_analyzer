@@ -4,7 +4,7 @@
 
 ## Setup
 
-Requisitos: Rust (stable), Node 24 (o LTS ativo) e, opcionalmente,
+Requisitos: Rust (stable), Node 26 (o LTS ativo) e, opcionalmente,
 [`just`](https://just.systems) para o task runner. Qualquer outro major do Node é
 um erro de instalação, não um aviso (`engines` mais `engineStrict`); o
 [`.nvmrc`](../../.nvmrc) fixa a versão exata que o CI roda.
