@@ -24,8 +24,8 @@ packages:
 # shared version *here*, not with `pnpm add`.
 catalog:
   "@types/node": ^24.13.3
-  typescript: ~7.0.2
-  vitest: ^5.0.5
+  typescript: ~7.1.2
+  vitest: ^5.1.2
 
 # Node 24 (the active LTS) is the only supported major, and a mismatch is an
 # error rather than the default warning — a version nobody tested is not

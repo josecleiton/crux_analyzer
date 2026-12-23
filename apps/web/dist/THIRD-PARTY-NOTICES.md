@@ -11,14 +11,14 @@ what ships and nothing else. Regenerate with `just notices`.
 
 ## elkjs — Eclipse Public License 2.0
 
-crux_analyzer bundles **elkjs 0.12.0**, used unmodified as its graph
+crux_analyzer bundles **elkjs 0.12.2**, used unmodified as its graph
 layout engine. elkjs is available under `EPL-2.0 OR GPL-3.0-or-later`, and
 **this project elects the EPL-2.0**.
 
 As EPL-2.0 §3.1(a) requires: the source code of elkjs is available under the
 Eclipse Public License 2.0, and can be obtained from
 <https://github.com/kieler/elkjs> and from the npm registry
-(`npm pack elkjs@0.12.0`). elkjs is emitted as its own chunk
+(`npm pack elkjs@0.12.2`). elkjs is emitted as its own chunk
 (`assets/elk-*.js`), separate from this project's own code.
 
 The full text of the EPL-2.0 appears in the license texts below.
@@ -44,7 +44,7 @@ The full text of the EPL-2.0 appears in the license texts below.
 | [d3-zoom](https://d3js.org/d3-zoom/) | 3.0.0 | ISC | Copyright 2010-2021 Mike Bostock |
 | decode-named-character-reference | 1.3.0 | MIT | Copyright (c) Titus Wormer <tituswormer@gmail.com> |
 | devlop | 1.1.0 | MIT | Copyright (c) 2023 Titus Wormer <tituswormer@gmail.com> |
-| elkjs | 0.12.0 | EPL-2.0 OR GPL-3.0-or-later | Ulf Rüegg |
+| elkjs | 0.12.2 | EPL-2.0 OR GPL-3.0-or-later | Ulf Rüegg |
 | estree-util-is-identifier-name | 3.0.0 | MIT | Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com> |
 | extend | 3.0.2 | MIT | Copyright (c) 2014 Stefan Thomas |
 | hast-util-to-jsx-runtime | 2.3.6 | MIT | Copyright (c) Titus Wormer <tituswormer@gmail.com> |
@@ -333,7 +333,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### EPL-2.0 OR GPL-3.0-or-later — elkjs 0.12.0
+### EPL-2.0 OR GPL-3.0-or-later — elkjs 0.12.2
 
 ```
 # Eclipse Public License - v 2.0
