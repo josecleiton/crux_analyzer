@@ -7,7 +7,11 @@
 Requisitos: Rust (stable), Node 26 (o LTS ativo) e, opcionalmente,
 [`just`](https://just.systems) para o task runner. Qualquer outro major do Node é
 um erro de instalação, não um aviso (`engines` mais `engineStrict`); o
-[`.nvmrc`](../../.nvmrc) fixa a versão exata que o CI roda.
+[`.nvmrc`](../../.nvmrc) fixa a versão exata que o CI roda. Mudar de major do
+Node é uma mudança só, feita à mão: `.nvmrc`, `engines.node` no `package.json` da
+raiz e o `@types/node` do catálogo, juntos — o dependabot propõe bumps minor e
+patch do `@types/node`, mas nunca o major, que tiparia APIs que o runtime fixado
+não tem.
 
 O pnpm não é instalado à parte: `packageManager`, no `package.json` da raiz, fixa
 a versão *e* o sha512 dela, e o corepack busca exatamente isso.
