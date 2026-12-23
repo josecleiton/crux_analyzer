@@ -212,8 +212,10 @@ The rules:
 - `THIRD-PARTY-NOTICES.md` is **generated from what each artifact ships**, never
   hand-maintained and never derived from the installed tree: the web half from
   the chunks the bundler emitted, the Rust half from the crates linked into the
-  binary. `just notices-current` (inside `just check`) makes a missing notice a
-  red build.
+  binary. The half that ships is held by CI: it is rebuilt into `apps/web/dist/`
+  on every build, and `just web-current` makes a stale committed copy a red
+  build. The repository-root union is checked by `just notices-current`, which
+  runs by hand — it is not part of `just check` or CI.
 - **Legal comments stay in the bundle** (`comments: { legal: true }`). Stripping a
   copyright header out of code you redistribute is the plainest version of this
   problem.

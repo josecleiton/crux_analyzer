@@ -100,16 +100,16 @@ source and compare against the CLI output before trusting the tests.
 ### What CI enforces
 
 `.github/workflows/ci.yml` runs `just check` (which now includes
-`fixture-guard`) plus `just docs-current`. Between them they cover the three
-ways this project can silently rot:
+`fixture-guard`) plus `just docs-current` and `just web-current`. Between them
+they cover the ways this project can silently rot:
 
 | Guard | Catches |
 | --- | --- |
 | `just check` | broken tests, clippy, a missing message-catalog key (`tsc`) |
 | `security` | a dependency advisory, a license outside the allowed set, a git or wildcard dependency |
-| `notices-current` | a dependency added without its notice reaching `THIRD-PARTY-NOTICES.md` |
 | `fixture-guard` | the fixture starting to warn, or its documentation regressing below the floor |
 | `docs-current` | a committed generated example that no longer matches the generator |
+| `web-current` | a committed `apps/web/dist` — the embedded bundle and the notices it ships — that no longer matches its sources |
 
 `just security` installs `cargo-deny` on first use, and `just notices` installs
 `cargo-about` the same way — a gate people skip because it needs setup is not a
@@ -118,9 +118,13 @@ lists must agree), and [security.md](security.md) explains what they defend.
 
 `THIRD-PARTY-NOTICES.md` is generated from **what each artifact actually ships**,
 not from what is installed: the web half from the chunks the bundler emitted
-(`apps/web/notices.ts`), the Rust half from the crates linked into the binary. So
-adding a dependency changes that file, and `notices-current` is what makes
-forgetting it a red build rather than a silent license violation.
+(`apps/web/notices.ts`), the Rust half from the crates linked into the binary. The
+web half is rebuilt on every build and travels inside `apps/web/dist/`, so
+`web-current` already turns a forgotten one red. The repository-root file — the
+union of both halves — has **no such guard**: `just notices-current` checks it,
+but it is not part of `just check` or CI. A change that moves a dependency
+therefore runs `just notices` and commits the result; dependabot PRs never do,
+so each one needs that follow-up commit before it merges.
 
 A dependency used by **both** `apps/web` and `apps/vscode` — today `typescript`,
 `vitest` and `@types/node` — has its version in the `catalog:` of
