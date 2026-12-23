@@ -11,14 +11,14 @@ what ships and nothing else. Regenerate with `just notices`.
 
 ## elkjs — Eclipse Public License 2.0
 
-crux_analyzer bundles **elkjs 0.12.0**, used unmodified as its graph
+crux_analyzer bundles **elkjs 0.12.2**, used unmodified as its graph
 layout engine. elkjs is available under `EPL-2.0 OR GPL-3.0-or-later`, and
 **this project elects the EPL-2.0**.
 
 As EPL-2.0 §3.1(a) requires: the source code of elkjs is available under the
 Eclipse Public License 2.0, and can be obtained from
 <https://github.com/kieler/elkjs> and from the npm registry
-(`npm pack elkjs@0.12.0`). elkjs is emitted as its own chunk
+(`npm pack elkjs@0.12.2`). elkjs is emitted as its own chunk
 (`assets/elk-*.js`), separate from this project's own code.
 
 The full text of the EPL-2.0 appears in the license texts below.
@@ -28,8 +28,8 @@ The full text of the EPL-2.0 appears in the license texts below.
 | Package | Version | License | Copyright |
 | --- | --- | --- | --- |
 | [@ungap/structured-clone](https://github.com/ungap/structured-clone#readme) | 1.3.3 | ISC | Copyright (c) 2021, Andrea Giammarchi, @WebReflection |
-| [@xyflow/react](https://reactflow.dev) | 12.11.2 | MIT | Copyright (c) 2019-2025 webkid GmbH |
-| @xyflow/system | 0.0.79 | MIT | Copyright (c) 2019-2025 webkid GmbH |
+| [@xyflow/react](https://reactflow.dev) | 12.12.0 | MIT | Copyright (c) 2019-2025 webkid GmbH |
+| @xyflow/system | 0.0.83 | MIT | Copyright (c) 2019-2025 webkid GmbH |
 | bail | 2.0.2 | MIT | Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com> |
 | classcat | 5.0.5 | MIT | Copyright © Jorge Bucaran <<https://jorgebucaran.com>> |
 | comma-separated-tokens | 2.0.3 | MIT | Copyright (c) 2016 Titus Wormer <tituswormer@gmail.com> |
@@ -44,7 +44,7 @@ The full text of the EPL-2.0 appears in the license texts below.
 | [d3-zoom](https://d3js.org/d3-zoom/) | 3.0.0 | ISC | Copyright 2010-2021 Mike Bostock |
 | decode-named-character-reference | 1.3.0 | MIT | Copyright (c) Titus Wormer <tituswormer@gmail.com> |
 | devlop | 1.1.0 | MIT | Copyright (c) 2023 Titus Wormer <tituswormer@gmail.com> |
-| elkjs | 0.12.0 | EPL-2.0 OR GPL-3.0-or-later | Ulf Rüegg |
+| elkjs | 0.12.2 | EPL-2.0 OR GPL-3.0-or-later | Ulf Rüegg |
 | estree-util-is-identifier-name | 3.0.0 | MIT | Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com> |
 | extend | 3.0.2 | MIT | Copyright (c) 2014 Stefan Thomas |
 | hast-util-to-jsx-runtime | 2.3.6 | MIT | Copyright (c) Titus Wormer <tituswormer@gmail.com> |
@@ -74,12 +74,12 @@ The full text of the EPL-2.0 appears in the license texts below.
 | micromark-util-sanitize-uri | 2.0.1 | MIT | Copyright (c) Titus Wormer <tituswormer@gmail.com> |
 | micromark-util-subtokenize | 2.1.0 | MIT | Copyright (c) Titus Wormer <tituswormer@gmail.com> |
 | property-information | 7.2.0 | MIT | Copyright (c) Titus Wormer <mailto:tituswormer@gmail.com> |
-| [react](https://react.dev/) | 19.2.8 | MIT | Copyright (c) Meta Platforms, Inc. and affiliates. |
-| [react-dom](https://react.dev/) | 19.2.8 | MIT | Copyright (c) Meta Platforms, Inc. and affiliates. |
+| [react](https://react.dev/) | 19.3.1 | MIT | Copyright (c) Meta Platforms, Inc. and affiliates. |
+| [react-dom](https://react.dev/) | 19.3.1 | MIT | Copyright (c) Meta Platforms, Inc. and affiliates. |
 | react-markdown | 10.1.0 | MIT | Copyright (c) Espen Hovlandsdal |
 | [remark-parse](https://remark.js.org) | 11.0.0 | MIT | Copyright (c) 2014 Titus Wormer <tituswormer@gmail.com> |
 | remark-rehype | 11.1.2 | MIT | Copyright (c) Titus Wormer <tituswormer@gmail.com> |
-| [scheduler](https://react.dev/) | 0.27.0 | MIT | Copyright (c) Meta Platforms, Inc. and affiliates. |
+| [scheduler](https://react.dev/) | 0.28.0 | MIT | Copyright (c) Meta Platforms, Inc. and affiliates. |
 | space-separated-tokens | 2.0.2 | MIT | Copyright (c) 2016 Titus Wormer <tituswormer@gmail.com> |
 | style-to-js | 1.1.21 | MIT | Copyright (c) 2020 Menglin "Mark" Xu <mark@remarkablemark.org> |
 | style-to-object | 1.0.14 | MIT | Copyright (c) 2017 Menglin "Mark" Xu <mark@remarkablemark.org> |
@@ -118,7 +118,7 @@ OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 ```
 
-### MIT — @xyflow/react 12.11.2, @xyflow/system 0.0.79
+### MIT — @xyflow/react 12.12.0, @xyflow/system 0.0.83
 
 ```
 MIT License
@@ -333,7 +333,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### EPL-2.0 OR GPL-3.0-or-later — elkjs 0.12.0
+### EPL-2.0 OR GPL-3.0-or-later — elkjs 0.12.2
 
 ```
 # Eclipse Public License - v 2.0
@@ -736,7 +736,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### MIT — react 19.2.8, react-dom 19.2.8, scheduler 0.27.0, use-sync-external-store 1.6.0
+### MIT — react 19.3.1, react-dom 19.3.1, scheduler 0.28.0, use-sync-external-store 1.6.0
 
 ```
 MIT License
