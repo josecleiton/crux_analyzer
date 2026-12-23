@@ -11,14 +11,14 @@ what ships and nothing else. Regenerate with `just notices`.
 
 ## elkjs — Eclipse Public License 2.0
 
-crux_analyzer bundles **elkjs 0.12.0**, used unmodified as its graph
+crux_analyzer bundles **elkjs 0.12.2**, used unmodified as its graph
 layout engine. elkjs is available under `EPL-2.0 OR GPL-3.0-or-later`, and
 **this project elects the EPL-2.0**.
 
 As EPL-2.0 §3.1(a) requires: the source code of elkjs is available under the
 Eclipse Public License 2.0, and can be obtained from
 <https://github.com/kieler/elkjs> and from the npm registry
-(`npm pack elkjs@0.12.0`). elkjs is emitted as its own chunk
+(`npm pack elkjs@0.12.2`). elkjs is emitted as its own chunk
 (`assets/elk-*.js`), separate from this project's own code.
 
 The full text of the EPL-2.0 appears in the license texts below.
@@ -44,7 +44,7 @@ The full text of the EPL-2.0 appears in the license texts below.
 | [d3-zoom](https://d3js.org/d3-zoom/) | 3.0.0 | ISC | Copyright 2010-2021 Mike Bostock |
 | decode-named-character-reference | 1.3.0 | MIT | Copyright (c) Titus Wormer <tituswormer@gmail.com> |
 | devlop | 1.1.0 | MIT | Copyright (c) 2023 Titus Wormer <tituswormer@gmail.com> |
-| elkjs | 0.12.0 | EPL-2.0 OR GPL-3.0-or-later | Ulf Rüegg |
+| elkjs | 0.12.2 | EPL-2.0 OR GPL-3.0-or-later | Ulf Rüegg |
 | estree-util-is-identifier-name | 3.0.0 | MIT | Copyright (c) 2020 Titus Wormer <tituswormer@gmail.com> |
 | extend | 3.0.2 | MIT | Copyright (c) 2014 Stefan Thomas |
 | hast-util-to-jsx-runtime | 2.3.6 | MIT | Copyright (c) Titus Wormer <tituswormer@gmail.com> |
@@ -333,7 +333,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### EPL-2.0 OR GPL-3.0-or-later — elkjs 0.12.0
+### EPL-2.0 OR GPL-3.0-or-later — elkjs 0.12.2
 
 ```
 # Eclipse Public License - v 2.0
@@ -1033,9 +1033,9 @@ SOFTWARE.
 | [anstyle-parse 1.0.0](https://github.com/rust-cli/anstyle.git) | MIT License |
 | [anstyle-query 1.1.5](https://github.com/rust-cli/anstyle.git) | MIT License |
 | [anstyle 1.0.14](https://github.com/rust-cli/anstyle.git) | MIT License |
-| [clap 4.6.7](https://github.com/clap-rs/clap) | MIT License |
-| [clap_builder 4.6.7](https://github.com/clap-rs/clap) | MIT License |
-| [clap_derive 4.6.7](https://github.com/clap-rs/clap) | MIT License |
+| [clap 4.6.10](https://github.com/clap-rs/clap) | MIT License |
+| [clap_builder 4.6.10](https://github.com/clap-rs/clap) | MIT License |
+| [clap_derive 4.6.9](https://github.com/clap-rs/clap) | MIT License |
 | [clap_lex 1.1.0](https://github.com/clap-rs/clap) | MIT License |
 | [colorchoice 1.0.5](https://github.com/rust-cli/anstyle.git) | MIT License |
 | [is_terminal_polyfill 1.70.2](https://github.com/polyfill-rs/is_terminal_polyfill) | MIT License |
@@ -1048,12 +1048,12 @@ SOFTWARE.
 | [itoa 1.0.18](https://github.com/dtolnay/itoa) | MIT License |
 | [proc-macro2 1.0.107](https://github.com/dtolnay/proc-macro2) | MIT License |
 | [quote 1.0.47](https://github.com/dtolnay/quote) | MIT License |
-| [serde 1.0.229](https://github.com/serde-rs/serde) | MIT License |
-| [serde_core 1.0.229](https://github.com/serde-rs/serde) | MIT License |
-| [serde_derive 1.0.229](https://github.com/serde-rs/serde) | MIT License |
-| [serde_json 1.0.154](https://github.com/serde-rs/json) | MIT License |
+| [serde 1.0.230](https://github.com/serde-rs/serde) | MIT License |
+| [serde_core 1.0.230](https://github.com/serde-rs/serde) | MIT License |
+| [serde_derive 1.0.230](https://github.com/serde-rs/serde) | MIT License |
+| [serde_json 1.0.157](https://github.com/serde-rs/json) | MIT License |
 | [syn 2.0.119](https://github.com/dtolnay/syn) | MIT License |
-| [syn 3.0.8](https://github.com/dtolnay/syn) | MIT License |
+| [syn 3.0.10](https://github.com/dtolnay/syn) | MIT License |
 | [unicode-ident 1.0.24](https://github.com/dtolnay/unicode-ident) | MIT License |
 | [zmij 1.0.23](https://github.com/dtolnay/zmij) | MIT License |
 | [typenum 1.20.1](https://github.com/paholg/typenum) | MIT License |
@@ -1061,9 +1061,9 @@ SOFTWARE.
 | [walkdir 2.5.0](https://github.com/BurntSushi/walkdir) | MIT License |
 | [strsim 0.11.1](https://github.com/rapidfuzz/strsim-rs) | MIT License |
 | [same-file 1.0.6](https://github.com/BurntSushi/same-file) | MIT License |
-| [rust-embed-impl 8.13.0](https://pyrossh.dev/repos/rust-embed) | MIT License |
-| [rust-embed-utils 8.13.0](https://pyrossh.dev/repos/rust-embed) | MIT License |
-| [rust-embed 8.13.0](https://pyrossh.dev/repos/rust-embed) | MIT License |
+| [rust-embed-impl 8.14.0](https://pyrossh.dev/repos/rust-embed) | MIT License |
+| [rust-embed-utils 8.14.0](https://pyrossh.dev/repos/rust-embed) | MIT License |
+| [rust-embed 8.14.0](https://pyrossh.dev/repos/rust-embed) | MIT License |
 | [mime_guess 2.0.5](https://github.com/abonander/mime_guess) | MIT License |
 | [unicode-ident 1.0.24](https://github.com/dtolnay/unicode-ident) | Unicode License v3 |
 
@@ -1606,7 +1606,7 @@ DEALINGS IN THE SOFTWARE.
 
 ```
 
-#### MIT License — anstream 1.0.0, anstyle-parse 1.0.0, anstyle-query 1.1.5, anstyle 1.0.14, clap 4.6.7, clap_builder 4.6.7, clap_derive 4.6.7, clap_lex 1.1.0, colorchoice 1.0.5, is_terminal_polyfill 1.70.2
+#### MIT License — anstream 1.0.0, anstyle-parse 1.0.0, anstyle-query 1.1.5, anstyle 1.0.14, clap 4.6.10, clap_builder 4.6.10, clap_derive 4.6.9, clap_lex 1.1.0, colorchoice 1.0.5, is_terminal_polyfill 1.70.2
 
 ```
 Copyright (c) Individual contributors
@@ -1686,7 +1686,7 @@ USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ```
 
-#### MIT License — itoa 1.0.18, proc-macro2 1.0.107, quote 1.0.47, serde 1.0.229, serde_core 1.0.229, serde_derive 1.0.229, serde_json 1.0.154, syn 2.0.119, syn 3.0.8, unicode-ident 1.0.24, zmij 1.0.23
+#### MIT License — itoa 1.0.18, proc-macro2 1.0.107, quote 1.0.47, serde 1.0.230, serde_core 1.0.230, serde_derive 1.0.230, serde_json 1.0.157, syn 2.0.119, syn 3.0.10, unicode-ident 1.0.24, zmij 1.0.23
 
 ```
 Permission is hereby granted, free of charge, to any
@@ -1825,7 +1825,7 @@ THE SOFTWARE.
 
 ```
 
-#### MIT License — rust-embed-impl 8.13.0, rust-embed-utils 8.13.0, rust-embed 8.13.0
+#### MIT License — rust-embed-impl 8.14.0, rust-embed-utils 8.14.0, rust-embed 8.14.0
 
 ```
 The MIT License (MIT)
