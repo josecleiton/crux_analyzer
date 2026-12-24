@@ -9,7 +9,7 @@
  */
 
 import { useEffect } from 'react';
-import { useReactFlow, useStoreApi } from '@xyflow/react';
+import { useReactFlow, useReactFlowStoreApi } from '@xyflow/react';
 import { isRectInView, rectCenter } from './viewport';
 
 /** Frame this node — or the whole graph when no node is named. */
@@ -44,13 +44,13 @@ interface ViewportFocusProps {
   follow: FollowRequest | null;
   recenter: RecenterRequest | null;
   /** Padding of the framing, shared with the canvas' initial fitView. */
-  padding: number;
+  padding: `${number}%`;
 }
 
 export function ViewportFocus({ fit, follow, recenter, padding }: ViewportFocusProps) {
   const { fitView, setCenter, getZoom, getViewport, getInternalNode } = useReactFlow();
   // Read (never subscribe to) the pane size: a window resize must not pan.
-  const store = useStoreApi();
+  const { viewportStore } = useReactFlowStoreApi();
 
   useEffect(() => {
     if (!fit) return;
@@ -74,12 +74,12 @@ export function ViewportFocus({ fit, follow, recenter, padding }: ViewportFocusP
       width: node.measured.width ?? 0,
       height: node.measured.height ?? 0,
     };
-    const { width, height } = store.getState();
+    const { width, height } = viewportStore.getState();
     if (isRectInView(rect, { ...getViewport(), width, height })) return;
 
     const center = rectCenter(rect);
     void setCenter(center.x, center.y, { zoom: getZoom(), duration: animationDuration() });
-  }, [follow, getInternalNode, getViewport, getZoom, setCenter, store]);
+  }, [follow, getInternalNode, getViewport, getZoom, setCenter, viewportStore]);
 
   useEffect(() => {
     if (!recenter) return;
