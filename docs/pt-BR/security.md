@@ -226,8 +226,11 @@ As regras:
 - O `THIRD-PARTY-NOTICES.md` é **gerado a partir do que cada artefato distribui**,
   nunca mantido à mão e nunca derivado da árvore instalada: a metade web a partir
   dos chunks que o bundler emitiu, a metade Rust a partir das crates ligadas ao
-  binário. O `just notices-current` (dentro do `just check`) transforma uma nota
-  faltando em build vermelho.
+  binário. A metade que é distribuída fica a cargo do CI: ela é refeita no
+  `apps/web/dist/` a cada build, e o `just web-current` transforma uma cópia
+  versionada desatualizada em build vermelho. A união na raiz do repositório é
+  conferida pelo `just notices-current`, que roda à mão — ele não faz parte do
+  `just check` nem do CI.
 - **Comentários legais permanecem no bundle** (`comments: { legal: true }`).
   Remover um cabeçalho de copyright de código que você redistribui é a versão mais
   crua deste problema.

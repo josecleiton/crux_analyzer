@@ -30,8 +30,13 @@ const nodeTypes = {
 const edgeTypes = { routed: RoutedEdge };
 /** Containers are scenery: they never take part in the emphasis tiers. */
 const GROUP_TYPES = new Set(['machineGroup', 'compositeGroup']);
-/** Room left around the framed content, on load and on every framing. */
-const FIT_PADDING = 0.15;
+/**
+ * Room left around the framed content, on load and on every framing, as a share
+ * of the pane on each side. A string on purpose: React Flow 13 reads a bare
+ * number as *pixels*, so the old `0.15` (its legacy unit) would now leave no
+ * margin at all. 6.5% is the same framing — legacy `p` is `p / (2 * (1 + p))`.
+ */
+const FIT_PADDING = '6.5%';
 /**
  * How far out the canvas may zoom. React Flow's default floor is 0.5, which a
  * real core outgrows: a 16-machine one lays out around 8000×5600px, and framing
@@ -229,7 +234,7 @@ export function Graph({
       onPaneClick={() => onSelect(null)}
       nodesDraggable={false}
       nodesConnectable={false}
-      colorMode={theme}
+      forceColorMode={theme}
       ariaLabelConfig={ariaLabelConfig}
       fitView
       fitViewOptions={{ padding: FIT_PADDING }}

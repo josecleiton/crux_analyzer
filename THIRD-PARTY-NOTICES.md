@@ -28,20 +28,20 @@ The full text of the EPL-2.0 appears in the license texts below.
 | Package | Version | License | Copyright |
 | --- | --- | --- | --- |
 | [@ungap/structured-clone](https://github.com/ungap/structured-clone#readme) | 1.3.3 | ISC | Copyright (c) 2021, Andrea Giammarchi, @WebReflection |
-| [@xyflow/react](https://reactflow.dev) | 12.12.0 | MIT | Copyright (c) 2019-2025 webkid GmbH |
-| @xyflow/system | 0.0.83 | MIT | Copyright (c) 2019-2025 webkid GmbH |
+| [@xyflow/react](https://reactflow.dev) | 13.1.0 | MIT | Copyright (c) 2019-2025 webkid GmbH |
+| @xyflow/system | 1.0.2 | MIT | Copyright (c) 2019-2025 webkid GmbH |
 | bail | 2.0.2 | MIT | Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com> |
 | classcat | 5.0.5 | MIT | Copyright © Jorge Bucaran <<https://jorgebucaran.com>> |
 | comma-separated-tokens | 2.0.3 | MIT | Copyright (c) 2016 Titus Wormer <tituswormer@gmail.com> |
-| [d3-color](https://d3js.org/d3-color/) | 3.1.0 | ISC | Copyright 2010-2022 Mike Bostock |
-| [d3-dispatch](https://d3js.org/d3-dispatch/) | 3.0.1 | ISC | Copyright 2010-2021 Mike Bostock |
-| [d3-drag](https://d3js.org/d3-drag/) | 3.0.0 | ISC | Copyright 2010-2021 Mike Bostock |
-| [d3-ease](https://d3js.org/d3-ease/) | 3.0.1 | BSD-3-Clause | Copyright 2010-2021 Mike Bostock |
-| [d3-interpolate](https://d3js.org/d3-interpolate/) | 3.0.1 | ISC | Copyright 2010-2021 Mike Bostock |
-| [d3-selection](https://d3js.org/d3-selection/) | 3.0.0 | ISC | Copyright 2010-2021 Mike Bostock |
-| [d3-timer](https://d3js.org/d3-timer/) | 3.0.1 | ISC | Copyright 2010-2021 Mike Bostock |
-| [d3-transition](https://d3js.org/d3-transition/) | 3.0.1 | ISC | Copyright 2010-2021 Mike Bostock |
-| [d3-zoom](https://d3js.org/d3-zoom/) | 3.0.0 | ISC | Copyright 2010-2021 Mike Bostock |
+| [d3-color](https://d3js.org/d3-color/) | 3.1.1 | ISC | Copyright 2010-2026 Mike Bostock |
+| [d3-dispatch](https://d3js.org/d3-dispatch/) | 3.0.2 | ISC | Copyright 2010-2026 Mike Bostock |
+| [d3-drag](https://d3js.org/d3-drag/) | 3.0.1 | ISC | Copyright 2010-2026 Mike Bostock |
+| [d3-ease](https://d3js.org/d3-ease/) | 3.0.2 | BSD-3-Clause | Copyright 2010-2026 Mike Bostock |
+| [d3-interpolate](https://d3js.org/d3-interpolate/) | 3.0.2 | ISC | Copyright 2010-2026 Mike Bostock |
+| [d3-selection](https://d3js.org/d3-selection/) | 3.0.1 | ISC | Copyright 2010-2026 Mike Bostock |
+| [d3-timer](https://d3js.org/d3-timer/) | 3.0.2 | ISC | Copyright 2010-2026 Mike Bostock |
+| [d3-transition](https://d3js.org/d3-transition/) | 3.0.2 | ISC | Copyright 2010-2026 Mike Bostock |
+| [d3-zoom](https://d3js.org/d3-zoom/) | 3.0.1 | ISC | Copyright 2010-2026 Mike Bostock |
 | decode-named-character-reference | 1.3.0 | MIT | Copyright (c) Titus Wormer <tituswormer@gmail.com> |
 | devlop | 1.1.0 | MIT | Copyright (c) 2023 Titus Wormer <tituswormer@gmail.com> |
 | elkjs | 0.12.2 | EPL-2.0 OR GPL-3.0-or-later | Ulf Rüegg |
@@ -75,6 +75,7 @@ The full text of the EPL-2.0 appears in the license texts below.
 | micromark-util-subtokenize | 2.1.0 | MIT | Copyright (c) Titus Wormer <tituswormer@gmail.com> |
 | property-information | 7.2.0 | MIT | Copyright (c) Titus Wormer <mailto:tituswormer@gmail.com> |
 | [react](https://react.dev/) | 19.3.1 | MIT | Copyright (c) Meta Platforms, Inc. and affiliates. |
+| react-compiler-runtime | 1.0.0 | MIT | — |
 | [react-dom](https://react.dev/) | 19.3.1 | MIT | Copyright (c) Meta Platforms, Inc. and affiliates. |
 | react-markdown | 10.1.0 | MIT | Copyright (c) Espen Hovlandsdal |
 | [remark-parse](https://remark.js.org) | 11.0.0 | MIT | Copyright (c) 2014 Titus Wormer <tituswormer@gmail.com> |
@@ -91,10 +92,9 @@ The full text of the EPL-2.0 appears in the license texts below.
 | unist-util-stringify-position | 4.0.0 | MIT | Copyright (c) 2016 Titus Wormer <tituswormer@gmail.com> |
 | unist-util-visit | 5.1.0 | MIT | Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com> |
 | unist-util-visit-parents | 6.0.2 | MIT | Copyright (c) 2016 Titus Wormer <tituswormer@gmail.com> |
-| use-sync-external-store | 1.6.0 | MIT | Copyright (c) Meta Platforms, Inc. and affiliates. |
 | vfile | 6.0.3 | MIT | Copyright (c) 2015 Titus Wormer <tituswormer@gmail.com> |
 | vfile-message | 4.0.3 | MIT | Copyright (c) Titus Wormer <tituswormer@gmail.com> |
-| [zustand](https://github.com/pmndrs/zustand) | 4.5.7 | MIT | Copyright (c) 2019 Paul Henschel |
+| [zustand](https://github.com/pmndrs/zustand) | 5.1.0 | MIT | Copyright (c) 2019 Paul Henschel |
 
 ## License texts
 
@@ -118,7 +118,7 @@ OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 ```
 
-### MIT — @xyflow/react 12.12.0, @xyflow/system 0.0.83
+### MIT — @xyflow/react 13.1.0, @xyflow/system 1.0.2
 
 ```
 MIT License
@@ -210,10 +210,10 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### ISC — d3-color 3.1.0
+### ISC — d3-color 3.1.1, d3-dispatch 3.0.2, d3-drag 3.0.1, d3-interpolate 3.0.2, d3-selection 3.0.1, d3-timer 3.0.2, d3-transition 3.0.2, d3-zoom 3.0.1
 
 ```
-Copyright 2010-2022 Mike Bostock
+Copyright 2010-2026 Mike Bostock
 
 Permission to use, copy, modify, and/or distribute this software for any purpose
 with or without fee is hereby granted, provided that the above copyright notice
@@ -228,28 +228,10 @@ TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
 THIS SOFTWARE.
 ```
 
-### ISC — d3-dispatch 3.0.1, d3-drag 3.0.0, d3-interpolate 3.0.1, d3-selection 3.0.0, d3-timer 3.0.1, d3-transition 3.0.1, d3-zoom 3.0.0
+### BSD-3-Clause — d3-ease 3.0.2
 
 ```
-Copyright 2010-2021 Mike Bostock
-
-Permission to use, copy, modify, and/or distribute this software for any purpose
-with or without fee is hereby granted, provided that the above copyright notice
-and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
-REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
-FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
-INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
-OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
-TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
-THIS SOFTWARE.
-```
-
-### BSD-3-Clause — d3-ease 3.0.1
-
-```
-Copyright 2010-2021 Mike Bostock
+Copyright 2010-2026 Mike Bostock
 Copyright 2001 Robert Penner
 All rights reserved.
 
@@ -736,7 +718,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### MIT — react 19.3.1, react-dom 19.3.1, scheduler 0.28.0, use-sync-external-store 1.6.0
+### MIT — react 19.3.1, react-dom 19.3.1, scheduler 0.28.0
 
 ```
 MIT License
@@ -974,7 +956,7 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### MIT — zustand 4.5.7
+### MIT — zustand 5.1.0
 
 ```
 MIT License
@@ -999,6 +981,16 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+### Packages that ship no license file
+
+These declare a license in `package.json` but include no license file of
+their own. The standard text of the license they declare applies; the
+declaration is reproduced here with the package.
+
+| Package | Version | License |
+| --- | --- | --- |
+| react-compiler-runtime | 1.0.0 | MIT |
 
 ---
 
