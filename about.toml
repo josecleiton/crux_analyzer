@@ -16,6 +16,7 @@ accepted = [
     "ISC",
     "Unicode-3.0",
     "CC0-1.0",
+    "BSL-1.0",
 ]
 
 # Only the targets this project actually builds and ships. Without this,
