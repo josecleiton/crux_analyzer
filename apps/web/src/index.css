@@ -6,6 +6,16 @@
  * theme is the `data-theme` attribute on <html> (see src/theme/theme.ts).
  */
 
+/*
+ * Cascade layers, weakest first. React Flow 13 ships its stylesheet inside
+ * `@layer xyflow`, and an unlayered rule beats every layered one whatever its
+ * specificity — so the universal reset below, left unlayered, would zero React
+ * Flow's own margins and paddings (its panels and control buttons). Declared
+ * here, before the stylesheet that names `xyflow` loads, `reset` sits under it.
+ * Everything else in this file stays unlayered and still wins over both.
+ */
+@layer reset, xyflow;
+
 :root,
 :root[data-theme='light'] {
   color-scheme: light;
@@ -183,10 +193,12 @@
   --role-ring: var(--state-initial-ring);
 }
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+@layer reset {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
 }
 
 html,
