@@ -996,7 +996,7 @@ declaration is reproduced here with the package.
 
 ## Rust crates (the `crux-analyzer` binary)
 
-52 crates under MIT License.
+53 crates under MIT License.
 2 crates under ISC License.
 1 crate under Creative Commons Zero v1.0 Universal.
 1 crate under Unicode License v3.
@@ -1050,7 +1050,8 @@ declaration is reproduced here with the package.
 | [zmij 1.0.23](https://github.com/dtolnay/zmij) | MIT License |
 | [typenum 1.20.1](https://github.com/paholg/typenum) | MIT License |
 | [memchr 2.8.3](https://github.com/BurntSushi/memchr) | MIT License |
-| [walkdir 2.5.0](https://github.com/BurntSushi/walkdir) | MIT License |
+| [walkdir 2.5.1](https://github.com/BurntSushi/walkdir) | MIT License |
+| [walkdir 3.0.0](https://github.com/BurntSushi/walkdir) | MIT License |
 | [strsim 0.11.1](https://github.com/rapidfuzz/strsim-rs) | MIT License |
 | [same-file 1.0.6](https://github.com/BurntSushi/same-file) | MIT License |
 | [rust-embed-impl 8.14.0](https://pyrossh.dev/repos/rust-embed) | MIT License |
@@ -1734,7 +1735,7 @@ SOFTWARE.
 
 ```
 
-#### MIT License — memchr 2.8.3, walkdir 2.5.0
+#### MIT License — memchr 2.8.3, walkdir 2.5.1, walkdir 3.0.0
 
 ```
 The MIT License (MIT)
