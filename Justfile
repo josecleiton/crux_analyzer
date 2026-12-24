@@ -96,9 +96,10 @@ notices: web-build
     @cargo about generate --target x86_64-unknown-linux-gnu about.hbs >> THIRD-PARTY-NOTICES.md
     @echo "THIRD-PARTY-NOTICES.md regenerated"
 
-# The committed notices must be what the generators produce right now — the same
-# ratchet shape as `docs-current`. A new dependency either appears here or turns
-# the build red; there is no third outcome, which is how this debt stays paid.
+# The committed root notices must be what the generators produce right now — the
+# same ratchet shape as `docs-current`, but run by hand: it is not part of `check`
+# or CI, so a change that moves a dependency runs it and commits the result. The
+# half that ships, inside apps/web/dist, is held by `web-current` instead.
 notices-current: notices
     @git diff --exit-code -- THIRD-PARTY-NOTICES.md \
       || { echo "THIRD-PARTY-NOTICES.md is stale — commit the regenerated file"; exit 1; }

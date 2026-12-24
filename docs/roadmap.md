@@ -297,8 +297,9 @@ side already has the pattern.
 Two obligations that were unmet on every push to `main`, closed together. The
 generated `THIRD-PARTY-NOTICES.md` now ships in `apps/web/dist/` (so on Pages and
 inside `media/web`), at the VSIX root, and at the repository root as the union of
-both artifacts' notices; `just notices-current` inside `just check` keeps it
-honest. The rules are `docs/security.md` §10.
+both artifacts' notices. `just web-current` in CI keeps the shipped half honest;
+the root union is checked by `just notices-current`, run by hand since it left
+`just check` (4071739). The rules are `docs/security.md` §10.
 
 Investigating it corrected two things this section used to assert:
 
