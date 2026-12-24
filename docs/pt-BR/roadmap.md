@@ -308,8 +308,10 @@ um build vermelho; o lado web já tem o padrão.
 Duas obrigações que estavam descumpridas a cada push em `main`, fechadas juntas. O
 `THIRD-PARTY-NOTICES.md` gerado agora vai em `apps/web/dist/` (portanto no Pages e
 dentro de `media/web`), na raiz do VSIX, e na raiz do repositório como a união das
-notas dos dois artefatos; o `just notices-current` dentro do `just check` o mantém
-honesto. As regras estão em `docs/security.md` §10.
+notas dos dois artefatos. O `just web-current` no CI mantém honesta a metade
+distribuída; a união na raiz é conferida pelo `just notices-current`, que roda à
+mão desde que saiu do `just check` (4071739). As regras estão em
+`docs/security.md` §10.
 
 Investigar o assunto corrigiu duas coisas que esta seção afirmava:
 
