@@ -23,14 +23,14 @@ packages:
 # literal version and silently unlinks that package from the catalog — so bump a
 # shared version *here*, not with `pnpm add`.
 catalog:
-  "@types/node": ^24.13.3
+  "@types/node": ^26.6.12
   typescript: ~7.1.2
   vitest: ^5.1.2
 
-# Node 24 (the active LTS) is the only supported major, and a mismatch is an
+# Node 26 (the active LTS) is the only supported major, and a mismatch is an
 # error rather than the default warning — a version nobody tested is not
 # something to discover halfway through a build. `engines` in package.json
-# states the *contract* (any Node 24); `.nvmrc` pins the exact version CI and
+# states the *contract* (any Node 26); `.nvmrc` pins the exact version CI and
 # development actually run.
 engineStrict: true
 

@@ -32,6 +32,12 @@ updates:
       # `engines.vscode` in apps/vscode/package.json, never ahead of it — vsce
       # refuses to package when the types are newer. Raise both together, by hand.
       - dependency-name: "@types/vscode"
+      # `@types/node` describes the runtime, so its major is the Node major in
+      # `.nvmrc` and `engines.node` — a newer one types APIs the pinned Node does
+      # not have. Minor and patch still flow; the major moves with the runtime, by
+      # hand (see docs/development.md).
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /
