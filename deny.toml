@@ -31,6 +31,11 @@ allow = [
     # `notify` (the --watch backend). A public-domain dedication, so it imposes
     # no obligations on this MIT workspace.
     "CC0-1.0",
+    # `xxhash-rust`, a non-optional dependency of `notify` 9. Boost Software
+    # License: permissive, OSI-approved; it asks for its notice in source copies
+    # and exempts machine-executable object code, so the binary owes nothing —
+    # `about.toml` reproduces it in the notices anyway.
+    "BSL-1.0",
 ]
 confidence-threshold = 0.9
 
